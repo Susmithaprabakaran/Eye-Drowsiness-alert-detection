@@ -1,0 +1,7 @@
+ Python
+ OpenCV
+ MediaPipe
+ NumPy
+ Pygame
+ winsound
+ Threading
