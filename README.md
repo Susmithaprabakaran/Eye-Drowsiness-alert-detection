@@ -1,5 +1,3 @@
-.
-
 👁️ Eye Drowsiness Detection System (Software Project)
 📌 Project Overview
 
@@ -19,8 +17,7 @@ To generate real-time alerts
 
 To improve safety in fatigue-related scenarios
 
-🛠️ Technologies Used
-Programming Language
+🛠️ Technologies Used Programming Language
 
 Python
 
@@ -55,6 +52,7 @@ Detect drowsiness based on threshold
 Trigger alert if drowsiness is detected
 
 📊 Flow Chart
+
 Webcam
   ↓
 Video Capture
@@ -92,6 +90,7 @@ Employee fatigue detection
 Health and safety systems
 
 📂 Project Structure
+ 
 Eye-Drowsiness-Detection/
 │
 ├── main.py
